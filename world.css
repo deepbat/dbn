@@ -44,7 +44,7 @@ body.w-ready .life .hometown{color:#fff;text-shadow:0 2px 14px #7a2a0a}
 body.w-ready .life .album-footer{color:#fff}
 body.w-ready .contact{color:#fbeee0}
 body.w-ready .contact h2{text-shadow:0 2px 0 #f5abc766,0 8px 40px #ff8a4a88}
-@media (max-width:700px){#world .w-word{font-size:62vw}#w-cap{font-size:9px;max-width:70vw;bottom:62px}}
+@media (max-width:700px){#world .w-word{font-size:62vw}#w-cap{display:none}}
 @media (prefers-reduced-motion:reduce){#world .w-scene,#world{transition:none}}
 body.w-ready .about .paper,body.w-ready .about .paper dd,body.w-ready .about .paper dt,body.w-ready .about .paper span{color:#212322}
 body.w-ready .about .paper-stamp{color:#c0302a}
