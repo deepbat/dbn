@@ -51,22 +51,7 @@ function textlessCard(g, color, pos, scale=1) {
   return card;
 }
 
-// DESK: a complete miniature studio desk with monitor, mug, lamp and floating geometry.
-const desk = makeGroup('desk');
-box(desk, [7,.35,3], mat(0x5b2c1b), [0,-2.0,0]);
-box(desk, [6.5,.16,2.6], mat(0xa96735,.55), [0,-1.78,0]);
-box(desk, [2.9,1.8,.18], mat(0x171c27,.25,.35), [0,.05,.1], [0,-.05,0]);
-box(desk, [2.55,1.45,.04], mat(0x142e37,.2,.3,palette.teal,.25), [0,.08,.19], [0,-.05,0]);
-box(desk, [.16,1.1,.16], mat(0x2b3038), [0,-.95,.1]);
-box(desk, [1.6,.12,.9], mat(0x272d37), [0,-1.55,.1]);
-box(desk, [.08,1.2,.08], mat(palette.amber,.35,.2), [-2.35,-.95,.25], [0,0,.05]);
-torus(desk, .55, .08, mat(palette.orange,.3,.25), [-2.35,.15,.25], [Math.PI/2,0,0]);
-sphere(desk, .42, mat(0x9c4b1c,.4), [1.95,-1.2,.35]);
-torus(desk, .32, .09, mat(0xd4793a,.4), [2.28,-1.18,.35], [0,Math.PI/2,0]);
-box(desk, [.6,.12,1.8], mat(palette.orange,.45), [2.55,-.75,-.1]);
-sphere(desk, .72, mat(palette.amber,.18,.08,palette.orange,.2), [-3.2,.6,-.4]);
-textlessCard(desk, palette.pink, [2.55,1.1,.1], .75);
-box(desk, [1.1,.9,1.1], mat(palette.pink,.32), [-2.6,.65,.2], [.3,.4,.2]);
+// DESK: no 3D illustration behind the desk scene - he asked for it removed (2026-12-12).
 
 // BUILD: glowing network, terminals and a rotating wireframe cube.
 const build = makeGroup('build');
@@ -118,7 +103,7 @@ function sceneIndex(){
   ids.forEach((id,i)=>{const r=document.getElementById(id)?.getBoundingClientRect(); if(!r)return; const d=Math.abs(r.top+Math.min(r.height,height)*.5-height*.5); if(r.top<height*.7&&r.bottom>height*.3&&d<distance){best=i;distance=d;}});
   return best;
 }
-function activate(i){['desk','build','life','hello'].forEach((name,n)=>{groups[name].visible=n===i;});}
+function activate(i){['desk','build','life','hello'].forEach((name,n)=>{const g=groups[name]; if(g) g.visible=n===i;});}
 function animate(t=0){requestAnimationFrame(animate); const index=sceneIndex(); current += ((index>=0?index:-1)-current)*.06; if(index<0 && current<=-0.95){activate(-1); return;} const i=Math.round(current); activate(i);
   targetX=reduce?0:pointerX; targetY=reduce?0:pointerY;
   root.rotation.y += ((targetX*.12)-root.rotation.y)*.04; root.rotation.x += ((-targetY*.07)-root.rotation.x)*.04;
