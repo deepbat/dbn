@@ -143,3 +143,23 @@ html,body{overflow-x:clip}
 
 @media(max-width:700px){.desk-cube{width:55px;height:55px;font-size:13px}.desk-orb{width:75px;height:75px}.desk-card{right:4%;bottom:28%;width:130px;height:85px;padding:10px;font-size:8px}.desk-card b{font-size:19px}.desk-book{width:100px;height:20px}.desk-lamp{right:-25px;transform:scale(.7);transform-origin:bottom right}.build-wire{width:105px;height:105px}.build-terminal{top:calc(50% + 27vw);font-size:10px}.build-node{width:12px;height:12px}.build-node:after{width:70px}.life-frame-one{left:-4%;width:130px;height:105px}.life-frame-two{right:-4%;width:115px;height:95px}.life-sun{width:65px;height:65px;right:9%}.life-mountain{height:150px;bottom:25%}.hello-moon{width:75px;height:75px;right:11%}.hello-moon:after{width:70px;height:70px}.hello-ring{width:150px;height:150px}.hello-bubble{bottom:27%;font-size:24px;padding:13px 18px}}
 @media(prefers-reduced-motion:reduce){#world .w-object,#world .w-object *{animation:none!important;transition:none!important}.desk-cube,.desk-orb,.desk-card,.desk-book,.desk-lamp,.build-wire,.build-node,.build-terminal,.life-sun,.life-frame,.life-bird,.hello-ring,.hello-star,.hello-bubble{transform:none!important}.hello-bubble{left:50%}}
+
+/* ===== desk light: one control, the room follows the hour. world.js sets --lamp (0 = office daylight, 1 = evening lamp). ===== */
+#world .s-desk .w-daywash{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#9fc0ff7a,#d6e8ff3d 52%,#ffffff14);opacity:calc(1 - var(--lamp,0));transition:opacity .25s linear}
+#world .s-desk .w-lampglow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(34% 40% at 84% 14%,#ffb03ac4,#ff8a3200 70%);opacity:calc(.05 + var(--lamp,0)*.95);transition:opacity .25s linear}
+.st-desk .st-hour{position:absolute;right:max(16px,4vw);top:56px;display:flex;align-items:center;gap:12px;z-index:6}
+.st-hour output{font:500 11px/1 Mono,ui-monospace,monospace;letter-spacing:.12em;color:#ffd9a0;min-width:3.4em}
+.st-hour input{width:108px;-webkit-appearance:none;appearance:none;height:2px;border-radius:2px;background:linear-gradient(90deg,#a8caff,#ffb45a);outline:none;cursor:grab}
+.st-hour input:focus-visible{outline:1px solid #ffd9a0;outline-offset:8px}
+.st-hour input::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:15px;border-radius:50%;background:#fff4de;border:0;box-shadow:0 0 12px #ffb45a,0 2px 6px #0007}
+.st-hour input::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:#fff4de;border:0;box-shadow:0 0 12px #ffb45a,0 2px 6px #0007}
+@media (prefers-reduced-motion:reduce){#world .s-desk .w-daywash,#world .s-desk .w-lampglow{transition:none}}
+@media (max-width:700px){
+  .st-desk .st-hour{right:14px;top:46px;gap:9px}
+  .st-hour input{width:74px}
+  .st-work .st-term{display:none}
+  .photo figcaption{font-size:11px;line-height:1.3}
+  .photo-left,.photo-right{padding-bottom:26px}
+  .photo-left{left:-26px;bottom:21%}
+  .photo-right{right:-24px;bottom:13%}
+}

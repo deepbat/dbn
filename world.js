@@ -73,3 +73,21 @@ beats.forEach(function(b){var p=b.st._p,r=b.r,i=c((p-r[0])/Math.max(.001,r[1]-r[
 var busy=false;function q(){if(!busy){busy=true;requestAnimationFrame(function(){busy=false;run()})}}
 addEventListener('scroll',q,{passive:true});addEventListener('resize',q);run();
 })();
+
+/* desk light: one control, the room follows the hour. Starts at Deepak's real local time. */
+(function(){
+var el=document.getElementById('desk-hour');if(!el)return;
+var out=document.getElementById('dh-out'),world=document.getElementById('world');
+function lampFor(h){if(h<6||h>=20)return 1;if(h>=17)return (h-17)/3;return 0}
+function set(){
+ var h=parseFloat(el.value),l=lampFor(h),hh=Math.floor(h),mm=Math.round((h-hh)*60);
+ world.style.setProperty('--lamp',l.toFixed(3));
+ var t=(hh<10?'0':'')+hh+':'+(mm<10?'0':'')+mm;
+ if(out)out.textContent=t;
+ el.setAttribute('aria-valuetext',t+(l>.5?', evening lamp':', office hours'));
+}
+el.addEventListener('input',set);
+var now=new Date(),ist=new Date(now.getTime()+now.getTimezoneOffset()*60000+330*60000);
+el.value=(ist.getHours()+ist.getMinutes()/60).toFixed(2);
+set();
+})();
