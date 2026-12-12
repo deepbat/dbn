@@ -1,673 +1,333 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Deepak Batra — Visual Archive &amp; Portfolio</title>
-  <meta name="description" content="A visual archive of Deepak Batra's photography — 15 frames in a tight editorial scroll with a scroll-scrubbed cinema intro." />
-  <link rel="canonical" href="https://deepak.my.id/gallery.html" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Deepak Batra — Photographs</title>
+<meta name="description" content="Fifteen frames from Deepak Batra's archive, lit like the rest of the site." />
+<meta name="theme-color" content="#050f16" />
+<link rel="canonical" href="https://deepak.my.id/gallery.html" />
 
-  <!-- Social / link previews -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Deepak Batra" />
-  <meta property="og:title" content="Deepak Batra — Visual Archive" />
-  <meta property="og:description" content="15 frames in a tight editorial scroll with a scroll-scrubbed cinema intro." />
-  <meta property="og:url" content="https://deepak.my.id/gallery.html" />
-  <meta property="og:image" content="https://deepak.my.id/gallery-16.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Deepak Batra — Visual Archive" />
-  <meta name="twitter:description" content="15 frames in a tight editorial scroll with a scroll-scrubbed cinema intro." />
-  <meta name="twitter:image" content="https://deepak.my.id/gallery-16.webp" />
+<!-- Social / link previews -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Deepak Batra" />
+<meta property="og:title" content="Deepak Batra — Photographs" />
+<meta property="og:description" content="Fifteen frames from the archive." />
+<meta property="og:url" content="https://deepak.my.id/gallery.html" />
+<meta property="og:image" content="https://deepak.my.id/gallery-16.webp" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Deepak Batra — Photographs" />
+<meta name="twitter:description" content="Fifteen frames from the archive." />
+<meta name="twitter:image" content="https://deepak.my.id/gallery-16.webp" />
 
-  <link rel="icon" href="icon.svg" type="image/svg+xml" />
-  <link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
 
-  <!-- Preload Local Fonts -->
-  <link rel="preload" href="f-instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="f-instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="f-inter.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="f-jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+<!-- Local fonts, same four the rest of the site uses -->
+<link rel="preload" href="f-instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="f-instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="f-inter.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="f-jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
 
-  <style>
-    @font-face {
-      font-family: 'Instrument Serif';
-      src: url('f-instrument-serif.woff2') format('woff2');
-      font-weight: 400;
-      font-style: normal;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: 'Instrument Serif';
-      src: url('f-instrument-serif-italic.woff2') format('woff2');
-      font-weight: 400;
-      font-style: italic;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: 'Inter';
-      src: url('f-inter.woff2') format('woff2');
-      font-weight: 100 900;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: 'JetBrains Mono';
-      src: url('f-jetbrains-mono.woff2') format('woff2');
-      font-weight: 100 800;
-      font-display: swap;
-    }
+<style>
+  @font-face{font-family:'Instrument Serif';src:url('f-instrument-serif.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+  @font-face{font-family:'Instrument Serif';src:url('f-instrument-serif-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+  @font-face{font-family:'Inter';src:url('f-inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
+  @font-face{font-family:'JetBrains Mono';src:url('f-jetbrains-mono.woff2') format('woff2');font-weight:100 800;font-display:swap}
 
-    :root {
-      --bg: #f6f4f0;
-      --fg: #141413;
-      --muted: #6e6d68;
-      --accent: #c84b31;
-      --border: rgba(20, 20, 19, 0.12);
-      --card-bg: rgba(255, 255, 255, 0.6);
-      --scroll-velocity: 0;
-      --font-serif: 'Instrument Serif', Georgia, serif;
-      --font-sans: 'Inter', -apple-system, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
-    }
+  :root{
+    --bg:#050f16;
+    --ink:#eef7f6;
+    --muted:#8fb3b8;
+    --teal:#2fe0c4;
+    --amber:#ffb45a;
+    --pink:#f5abc7;
+    --cream:#f5f0e6;
+    --bar:#f5f0e6;
+    --line:rgba(238,247,246,.12);
+    --serif:'Instrument Serif',Georgia,serif;
+    --sans:'Inter',-apple-system,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,monospace;
+  }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg);scroll-behavior:smooth}
+  body{
+    background:var(--bg);color:var(--ink);font-family:var(--sans);
+    overflow-x:hidden;overflow-x:clip;
+    -webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-size-adjust:100%;
+  }
+  ::selection{background:var(--teal);color:#04202a}
 
-    html {
-      /* background lives on html only: a background on body would paint over the
-         fixed z-index:-1 3D backdrop canvas (gallery-3d.js) */
-      background-color: var(--bg);
-    }
+  /* ---------- the neon room: fixed, CSS only, no libraries ---------- */
+  .room{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:
+    radial-gradient(120% 90% at 50% -10%,#0b2a33 0%,#071a22 45%,#050f16 100%)}
+  .room .glow{position:absolute;inset:-10%;will-change:opacity}
+  .g-a{background:radial-gradient(38% 32% at 78% 8%,rgba(47,224,196,.30),rgba(47,224,196,0) 70%);opacity:.9}
+  .g-b{background:radial-gradient(46% 36% at 8% 10%,rgba(255,180,90,.30),rgba(255,180,90,0) 72%);opacity:.9}
+  .g-c{background:radial-gradient(50% 40% at 50% 108%,rgba(245,171,199,.18),rgba(245,171,199,0) 70%);opacity:.9}
+  .room .gridlines{position:absolute;inset:0;opacity:.5;background:
+    linear-gradient(rgba(47,224,196,.055) 1px,transparent 1px) 0 0/52px 52px,
+    linear-gradient(90deg,rgba(47,224,196,.055) 1px,transparent 1px) 0 0/52px 52px;
+    -webkit-mask-image:radial-gradient(120% 90% at 50% 20%,#000 30%,transparent 88%);
+            mask-image:radial-gradient(120% 90% at 50% 20%,#000 30%,transparent 88%)}
+  .room .word{
+    position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);
+    font:italic 400 clamp(150px,34vw,520px)/.8 var(--serif);letter-spacing:-.04em;white-space:nowrap;
+    color:transparent;-webkit-text-stroke:1.5px rgba(238,247,246,.085);
+  }
+  /* night: the room keeps a warmer lamp glow, the way the desk scene does */
+  body[data-hour="night"] .g-b{opacity:1;background:radial-gradient(46% 36% at 14% 18%,rgba(255,176,58,.34),rgba(255,138,50,0) 72%)}
+  body[data-hour="night"] .g-a{opacity:.55}
 
-    body {
-      color: var(--fg);
-      font-family: var(--font-sans);
-      /* clip (not hidden): overflow:hidden on html+body makes body the scroll
-         container, which silently disables position:sticky below (Android Chrome) */
-      overflow-x: hidden;
-      overflow-x: clip;
-      -webkit-font-smoothing: antialiased;
-      -webkit-text-size-adjust: 100%;
-      text-size-adjust: 100%;
-    }
+  /* ---------- top bar: the site's cream nav, kept identical to the homepage ---------- */
+  .topbar{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+    padding:.55rem 1rem;background:rgba(245,240,230,.96);color:#141413;
+    border-bottom:1px solid rgba(20,20,19,.14);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    font:500 .72rem/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;
+  }
+  .topbar a{color:#141413;text-decoration:none;padding:.3rem .55rem;border:1px solid rgba(20,20,19,.2);border-radius:999px;transition:background .2s,color .2s}
+  .topbar a:hover,.topbar a:focus-visible{background:#141413;color:var(--cream)}
+  .topbar .who{display:flex;align-items:center;gap:.5rem}
+  .topbar .who i{width:7px;height:7px;border-radius:50%;background:#fa4c16;display:block}
 
-    /* Minimal Top Bar */
-    .topbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 0.55rem 1rem;
-      background: var(--card-bg);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;z-index:1;min-height:86svh;
+    display:flex;flex-direction:column;justify-content:center;
+    padding:calc(56px + 8vh) 5vw 6vh;
+  }
+  .hero-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    font:500 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .hero-top b{color:var(--amber);font-weight:500}
+  h1{
+    margin:clamp(20px,5vh,52px) 0 0;
+    font:400 clamp(52px,12.5vw,178px)/.88 var(--serif);letter-spacing:-.035em;
+    color:#f7fdfb;
+  }
+  h1 em{font-style:italic;color:var(--teal);text-shadow:0 0 26px rgba(47,224,196,.55),0 0 70px rgba(47,224,196,.22)}
+  .hero p{margin-top:clamp(18px,3vh,30px);max-width:34ch;font-size:clamp(15px,3.9vw,19px);line-height:1.5;color:#cfe6e6}
+  .hero .rule{display:block;margin-top:clamp(22px,4vh,38px);height:1px;width:min(420px,72vw);
+    background:linear-gradient(90deg,var(--teal),rgba(47,224,196,.15) 60%,transparent);box-shadow:0 0 16px rgba(47,224,196,.45)}
+  .cue{position:absolute;left:5vw;bottom:3.4vh;font:500 11px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 
-    .topbar a {
-      color: var(--fg);
-      text-decoration: none;
-      padding: 0.25rem 0.5rem;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      transition: background 0.2s ease, color 0.2s ease;
-    }
+  /* ---------- the frames ---------- */
+  .archive{position:relative;z-index:1;padding:0 4vw 4rem;max-width:1500px;margin:0 auto}
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.6rem 1.3rem}
+  .frame{grid-column:span 4;position:relative;cursor:pointer;--a:var(--teal)}
+  .frame:nth-child(5n+1){grid-column:span 8}
+  .frame:nth-child(7n+3){grid-column:span 6}
+  .frame:nth-child(3n+2){--a:var(--amber)}
+  .frame:nth-child(3n+3){--a:var(--pink)}
+  .mat{
+    position:relative;overflow:hidden;border-radius:4px;
+    background:#08161d;border:1px solid rgba(238,247,246,.13);
+    box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(47,224,196,.05) inset;
+    transition:border-color .35s ease,box-shadow .35s ease,transform .35s ease;
+  }
+  .mat img{display:block;width:100%;height:auto;background:#08161d;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+  .frame:hover .mat,.frame:focus-visible .mat{
+    border-color:color-mix(in srgb,var(--a) 62%,transparent);
+    box-shadow:0 26px 70px rgba(0,0,0,.6),0 0 34px -6px var(--a);
+  }
+  .frame:hover .mat img{transform:scale(1.015)}
+  .frame:focus-visible{outline:none}
+  .frame:focus-visible .mat{outline:2px solid var(--a);outline-offset:3px}
+  .cap{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin-top:.5rem;
+    font:500 10px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .cap .label{font:400 1.05rem/1.2 var(--serif);font-style:italic;letter-spacing:0;text-transform:none;color:#dff2ef}
+  .cap .code{color:color-mix(in srgb,var(--a) 78%,#ffffff)}
 
-    .topbar a:hover {
-      background: var(--fg);
-      color: var(--bg);
-    }
+  @media (max-width:900px){
+    .grid{gap:1.15rem .7rem}
+    .frame,.frame:nth-child(5n+1),.frame:nth-child(7n+3){grid-column:span 6}
+    .cap{flex-direction:column;align-items:flex-start;gap:.15rem;font-size:9px}
+    .cap .label{font-size:.95rem}
+  }
 
-    .topbar a:focus-visible,
-    .gallery-item:focus-visible,
-    .lightbox-close:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
+  /* ---------- footer ---------- */
+  .foot{position:relative;z-index:1;padding:2.5rem 5vw 7rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;
+    align-items:baseline;justify-content:space-between;border-top:1px solid var(--line);
+    font:500 11px/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .foot .brand{font:800 28px/1 var(--sans);letter-spacing:-3px;color:var(--ink);text-decoration:none;text-transform:none}
+  .foot .brand span{font-family:var(--serif);font-style:italic;font-size:31px}
+  .foot .brand i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#fa4c16;margin-left:6px}
+  .foot a{color:var(--ink);text-decoration:none}
+  .foot a:hover{color:var(--teal)}
 
-    /* Floating quick nav: Home + Back to top (reachable from every scroll position) */
-    .quicknav {
-      position: fixed;
-      right: 14px;
-      bottom: 16px;
-      z-index: 1000;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 8px;
-    }
+  /* ---------- floating quick nav ---------- */
+  .quicknav{position:fixed;right:14px;bottom:16px;z-index:1000;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+  .quicknav a,.quicknav button{
+    font:500 .68rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#141413;
+    background:rgba(245,240,230,.94);border:1px solid rgba(20,20,19,.2);border-radius:999px;
+    padding:.55rem .95rem;text-decoration:none;cursor:pointer;
+    box-shadow:0 8px 22px rgba(0,0,0,.45);transition:background .2s,color .2s,opacity .3s,transform .3s;
+  }
+  .quicknav a:hover,.quicknav button:hover{background:#141413;color:var(--cream)}
+  .quicknav #backToTop{opacity:0;pointer-events:none;transform:translateY(8px)}
+  .quicknav #backToTop.show{opacity:1;pointer-events:auto;transform:none}
 
-    .quicknav a,
-    .quicknav button {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--fg);
-      background: var(--card-bg);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.55rem 0.95rem;
-      text-decoration: none;
-      cursor: pointer;
-      box-shadow: 0 6px 18px rgba(20, 16, 8, 0.14);
-      transition: background 0.2s ease, color 0.2s ease, opacity 0.3s ease, transform 0.3s ease;
-    }
+  /* ---------- lightbox ---------- */
+  .lightbox{position:fixed;inset:0;z-index:2000;display:none;align-items:center;justify-content:center;padding:3rem;
+    background:rgba(4,12,17,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);cursor:zoom-out}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:90vw;max-height:85vh;object-fit:contain;border-radius:3px;
+    box-shadow:0 0 0 1px rgba(238,247,246,.16),0 30px 90px rgba(0,0,0,.7),0 0 60px -10px rgba(47,224,196,.45)}
+  .lightbox-close{position:absolute;top:1.15rem;right:1.15rem;width:44px;height:44px;border-radius:999px;
+    border:1px solid rgba(238,247,246,.35);background:rgba(238,247,246,.08);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
+  .lightbox-close:hover{background:rgba(238,247,246,.2)}
+  body.locked{overflow:hidden}
 
-    .quicknav a:hover,
-    .quicknav button:hover {
-      background: var(--fg);
-      color: var(--bg);
-    }
+  @media (max-width:700px){
+    .lightbox{padding:1rem}
+    .lightbox img{max-width:94vw;max-height:80vh}
+    .hero{min-height:0;padding:calc(52px + 11vh) 5vw 9vh}
+    h1{font-size:clamp(46px,12.6vw,120px)}
+    .room .word{font-size:52vw;top:30%;-webkit-text-stroke-color:rgba(238,247,246,.07)}
+    .cue{display:none}
+  }
 
-    .quicknav #backToTop {
-      opacity: 0;
-      pointer-events: none;
-      transform: translateY(8px);
-    }
-
-    .quicknav #backToTop.show {
-      opacity: 1;
-      pointer-events: auto;
-      transform: none;
-    }
-
-    .quicknav a:focus-visible,
-    .quicknav button:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
-
-    /* Kinetic Velocity Distortion */
-    .kinetic-skew {
-      transform: skewY(calc(var(--scroll-velocity) * 0.14deg));
-      transition: transform 0.12s linear;
-      will-change: transform;
-    }
-
-    /* Hero & Scroll-Scrubbed Cinema */
-    .hero-cinema {
-      position: relative;
-      height: 150vh;
-    }
-
-    .cinema-sticky {
-      position: sticky;
-      top: 0;
-      height: 100vh;
-      height: 100svh;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 4rem 4vw 1.5rem;
-      overflow: hidden;
-    }
-
-    .cinema-video-wrap {
-      position: absolute;
-      inset: 0;
-      z-index: 0;
-      opacity: 0.28;
-      pointer-events: none;
-      transition: opacity 0.4s ease;
-    }
-
-    .cinema-video-wrap video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .hero-top {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .portrait-card {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      padding: 0.65rem;
-      border: 1px solid var(--border);
-      background: var(--card-bg);
-      backdrop-filter: blur(8px);
-      border-radius: 12px;
-    }
-
-    .portrait-card img {
-      width: 64px;
-      height: 64px;
-      object-fit: cover;
-      border-radius: 8px;
-    }
-
-    .portrait-meta {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      line-height: 1.5;
-    }
-
-    .hero-title {
-      position: relative;
-      z-index: 2;
-      font-family: var(--font-serif);
-      font-size: clamp(2.75rem, 9vw, 8rem);
-      font-weight: 400;
-      line-height: 0.92;
-      letter-spacing: -0.02em;
-    }
-
-    .hero-title em {
-      font-style: italic;
-      color: var(--accent);
-    }
-
-    .cinema-scrub-bar {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-      padding-top: 0.75rem;
-    }
-
-    /* Editorial Scroll Archive */
-    .archive-section {
-      padding: 2rem 4vw 4rem;
-      max-width: 1600px;
-      margin: 0 auto;
-    }
-
-    .editorial-grid {
-      display: grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 1.5rem 1.25rem;
-    }
-
-    .gallery-item {
-      grid-column: span 4;
-      position: relative;
-      cursor: pointer;
-    }
-
-    .gallery-item:nth-child(5n+1) {
-      grid-column: span 8;
-    }
-
-    .gallery-item:nth-child(7n+3) {
-      grid-column: span 6;
-    }
-
-    .img-frame {
-      position: relative;
-      overflow: hidden;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--card-bg);
-    }
-
-    .img-frame img {
-      display: block;
-      width: 100%;
-      height: auto;
-      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
-    }
-
-    .gallery-item:hover .img-frame img {
-      transform: scale(1.04);
-    }
-
-    .item-caption {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-top: 0.45rem;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
-
-    .item-caption .serif-label {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 1.15rem;
-      color: var(--fg);
-    }
-
-    /* Denser mobile: two columns, smaller captions */
-    @media (max-width: 900px) {
-      .editorial-grid {
-        gap: 1rem 0.75rem;
-      }
-      .gallery-item,
-      .gallery-item:nth-child(5n+1),
-      .gallery-item:nth-child(7n+3) {
-        grid-column: span 6;
-      }
-      .item-caption {
-        flex-direction: column;
-        gap: 0.1rem;
-        font-size: 0.62rem;
-      }
-      .item-caption .serif-label {
-        font-size: 0.95rem;
-      }
-    }
-
-    /* Lightbox Modal */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 2000;
-      background: rgba(10, 10, 12, 0.92);
-      backdrop-filter: blur(12px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 3rem;
-      cursor: zoom-out;
-    }
-
-    .lightbox.open {
-      display: flex;
-    }
-
-    .lightbox img {
-      max-width: 90vw;
-      max-height: 85vh;
-      object-fit: contain;
-      border-radius: 4px;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: 1.25rem;
-      right: 1.25rem;
-      width: 44px;
-      height: 44px;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      background: rgba(255, 255, 255, 0.08);
-      color: #fff;
-      font-size: 1.4rem;
-      line-height: 1;
-      cursor: pointer;
-    }
-
-    body.lightbox-locked {
-      overflow: hidden;
-    }
-
-    @media (max-width: 640px) {
-      .lightbox {
-        padding: 1rem;
-      }
-      .lightbox img {
-        max-width: 94vw;
-        max-height: 80vh;
-      }
-    }
-
-    /* Reduced motion: no skew, no smooth scroll, no hover zoom, calmer video */
-    @media (prefers-reduced-motion: reduce) {
-      html, body {
-        transition: none;
-      }
-      .kinetic-skew {
-        transform: none !important;
-        transition: none;
-        will-change: auto;
-      }
-      .img-frame img,
-      .cinema-video-wrap {
-        transition: none;
-      }
-      .gallery-item:hover .img-frame img {
-        transform: none;
-      }
-      .hero-cinema {
-        height: 100vh;
-        height: 100svh;
-      }
-    }
-
-    /* 3D backdrop: floating archive plates behind everything (gallery-3d.js) */
-    #g-3d {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: -1;
-      pointer-events: none;
-    }
-
-    /* smooth settle for the pointer tilt on photo frames */
-    .img-frame,
-    .portrait-card {
-      transition: transform 0.25s ease-out;
-    }
-
-  </style>
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .mat,.mat img,.quicknav a,.quicknav button{transition:none}
+    .frame:hover .mat img{transform:none}
+  }
+</style>
 </head>
 <body>
 
-  <!-- Minimal Top Bar -->
-  <nav class="topbar" aria-label="Navigation">
-    <span>DBN // Visual Archive</span>
-    <a href="index.html">&larr; Home</a>
-  </nav>
+<!-- the neon room: gradients and one outlined word, no libraries -->
+<div class="room" aria-hidden="true">
+  <div class="glow g-b"></div>
+  <div class="glow g-a"></div>
+  <div class="glow g-c"></div>
+  <div class="gridlines"></div>
+  <b class="word">ARCHIVE</b>
+</div>
 
-  <!-- Scroll-Scrubbed Cinema + Archive -->
-  <section class="hero-cinema" id="cinemaSection">
-    <div class="cinema-sticky">
-      <div class="cinema-video-wrap">
-        <video id="heroVideo" src="clip-01.mp4" muted playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
-      </div>
+<nav class="topbar" aria-label="Navigation">
+  <span class="who"><i></i>DBN // PHOTOGRAPHS</span>
+  <a href="index.html">&larr; Home</a>
+</nav>
 
-      <div class="hero-top">
-        <div class="portrait-card">
-          <picture>
-            <source srcset="portrait-720.jpg" media="(max-width: 768px)" />
-            <img src="assets/portrait.jpg" alt="Deepak Batra" />
-          </picture>
-          <div class="portrait-meta">
-            <div><strong>DEEPAK BATRA</strong></div>
-            <div>HOST // deepak.my.id</div>
-            <div id="liveVelocity">VEL // 0.00 px/f</div>
-          </div>
-        </div>
-      </div>
+<header class="hero">
+  <div class="hero-top"><b>The archive</b><span id="frameCount">15 frames</span></div>
+  <h1>Selected <em>Visual</em><br />Works &amp; Index</h1>
+  <p>Fifteen frames, kept as they were. Tap any one to open it full.</p>
+  <i class="rule" aria-hidden="true"></i>
+  <span class="cue">scroll &darr;</span>
+</header>
 
-      <h1 class="hero-title kinetic-skew">
-        Selected <em>Visual</em><br />Works &amp; Index
-      </h1>
+<main class="archive">
+  <div class="grid" id="grid"></div>
+</main>
 
-      <div class="cinema-scrub-bar">
-        <span>CLIP-01.MP4 // SCROLL-SCRUBBED TIMELINE</span>
-        <span id="timecodeDisplay">TC 00:00.00</span>
-      </div>
-    </div>
-  </section>
+<footer class="foot">
+  <a class="brand" href="index.html" aria-label="Deepak Batra home">db<span>n</span><i></i></a>
+  <p>Photographs, kept.</p>
+  <a href="index.html">&larr; back to the site</a>
+</footer>
 
-  <main class="archive-section">
-    <div class="editorial-grid" id="editorialGrid"></div>
-  </main>
+<div class="quicknav">
+  <a href="index.html">&larr; Home</a>
+  <button id="backToTop" type="button" aria-label="Back to top">&uarr; Top</button>
+</div>
 
-  <!-- Floating quick nav: Home + Back to top -->
-  <div class="quicknav">
-    <a href="index.html">&larr; Home</a>
-    <button id="backToTop" type="button" aria-label="Back to top">&uarr; Top</button>
-  </div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photo">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close expanded photo">&times;</button>
+  <img id="lightboxImg" src="" alt="" />
+</div>
 
-  <!-- Fullscreen Lightbox -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photo">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close expanded photo">&times;</button>
-    <img id="lightboxImg" src="" alt="" />
-  </div>
+<script>
+(function () {
+  'use strict';
 
-  <!-- Local Smooth Scroll Library -->
-  <script src="lenis.js"></script>
-  <script src="gallery-3d.js"></script>
-  <script>
-    // 1. Exact Gallery Manifest from Repository
-    const galleryIds = [14, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30];
-    const galleryItems = galleryIds.map((num) => ({
-      id: `GAL-${num}`,
-      num: num,
-      src: `gallery-${num}.webp`,
-      title: `Archive Plate No. ${num}`
-    }));
+  /* 1. The archive manifest, unchanged: same fifteen frames, same order. */
+  var ids = [14, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30];
+  var grid = document.getElementById('grid');
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightboxImg');
+  var lightboxClose = document.getElementById('lightboxClose');
+  var lastFocused = null;
 
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var count = document.getElementById('frameCount');
+  if (count) count.textContent = ids.length + ' frames';
 
-    // 2. Populate the Editorial Scroll View
-    const editorialGrid = document.getElementById('editorialGrid');
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightboxImg');
-    const lightboxClose = document.getElementById('lightboxClose');
-
-    let lenis = null;
-    let lastFocused = null;
-
-    function openLightbox(item) {
-      lastFocused = document.activeElement;
-      lightboxImg.src = item.src;
-      lightboxImg.alt = item.title;
-      lightbox.classList.add('open');
-      document.body.classList.add('lightbox-locked');
-      if (lenis) lenis.stop();
-      lightboxClose.focus();
-    }
-
-    function closeLightbox() {
-      if (!lightbox.classList.contains('open')) return;
-      lightbox.classList.remove('open');
-      document.body.classList.remove('lightbox-locked');
-      if (lenis) lenis.start();
-      if (lastFocused && lastFocused.focus) lastFocused.focus();
-    }
-
-    lightbox.addEventListener('click', (e) => {
-      if (e.target !== lightboxImg) closeLightbox();
+  ids.forEach(function (num) {
+    var title = 'Plate ' + num;
+    var el = document.createElement('article');
+    el.className = 'frame';
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', 'Open plate ' + num + ' full screen');
+    el.innerHTML =
+      '<div class="mat"><img src="gallery-' + num + '.webp" alt="Archive plate ' + num + '" loading="lazy" decoding="async" /></div>' +
+      '<div class="cap"><span class="label">' + title + '</span><span class="code">[GAL-' + num + ' // WEBP]</span></div>';
+    el.addEventListener('click', function () { open(el); });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(el); }
     });
+    grid.appendChild(el);
+  });
 
-    galleryItems.forEach((item) => {
-      const el = document.createElement('article');
-      el.className = 'gallery-item kinetic-skew';
-      el.setAttribute('tabindex', '0');
-      el.setAttribute('role', 'button');
-      el.setAttribute('aria-label', `Open ${item.title} full screen`);
-      el.innerHTML = `
-        <div class="img-frame">
-          <img src="${item.src}" alt="${item.title}" loading="lazy" />
-        </div>
-        <div class="item-caption">
-          <span class="serif-label">${item.title}</span>
-          <span>[${item.id} // WEBP]</span>
-        </div>
-      `;
-      el.addEventListener('click', () => openLightbox(item));
-      el.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          openLightbox(item);
-        }
-      });
-      editorialGrid.appendChild(el);
-    });
+  function open(el) {
+    var img = el.querySelector('img');
+    lastFocused = document.activeElement;
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightbox.classList.add('open');
+    document.body.classList.add('locked');
+    lightboxClose.focus();
+  }
+  function close() {
+    if (!lightbox.classList.contains('open')) return;
+    lightbox.classList.remove('open');
+    document.body.classList.remove('locked');
+    lightboxImg.removeAttribute('src');
+    if (lastFocused && lastFocused.focus) lastFocused.focus();
+  }
+  lightbox.addEventListener('click', function (e) { if (e.target !== lightboxImg) close(); });
+  lightboxClose.addEventListener('click', close);
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 
-    // 3. Lenis Smooth Scroll + Velocity Physics + Video Scrubbing
-    const video = document.getElementById('heroVideo');
-    const cinemaSection = document.getElementById('cinemaSection');
-    const timecodeDisplay = document.getElementById('timecodeDisplay');
-    const liveVelocity = document.getElementById('liveVelocity');
+  /* 2. Back to top appears once you are into the frames */
+  var backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', function () {
+    backToTop.classList.toggle('show', window.scrollY > window.innerHeight * 0.9);
+  }, { passive: true });
+  backToTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
 
-    function formatTimecode(t) {
-      const s = Math.floor(t);
-      const f = Math.floor((t - s) * 100);
-      return `TC 00:${String(s).padStart(2, '0')}.${String(f).padStart(2, '0')}`;
-    }
+  /* 3. The room follows the hour, the way the desk scene does: warmer lamp at night. */
+  var now = new Date();
+  var ist = new Date(now.getTime() + now.getTimezoneOffset() * 60000 + 330 * 60000);
+  var h = ist.getHours();
+  document.body.setAttribute('data-hour', (h < 6 || h >= 20) ? 'night' : 'day');
 
-    if (!reduceMotion && typeof Lenis !== 'undefined') {
-      lenis = new Lenis({ lerp: 0.09, smoothWheel: true });
-      function raf(time) {
-        lenis.raf(time);
-        requestAnimationFrame(raf);
-      }
-      requestAnimationFrame(raf);
-
-      let lastScrub = -1;
-      let lastScrubAt = 0;
-
-      lenis.on('scroll', ({ scroll, velocity }) => {
-        const clampedVel = Math.max(-25, Math.min(25, velocity));
-        document.documentElement.style.setProperty('--scroll-velocity', clampedVel.toFixed(2));
-        liveVelocity.textContent = `VEL // ${Math.abs(velocity).toFixed(2)} px/f`;
-
-        // Scrub clip-01.mp4 based on hero scroll progress (throttled: seek is decoder-heavy on phones)
-        if (video.duration) {
-          const maxScroll = cinemaSection.offsetHeight - window.innerHeight;
-          if (maxScroll > 0) {
-            const progress = Math.max(0, Math.min(1, scroll / maxScroll));
-            const target = progress * video.duration;
-            const now = performance.now();
-            if (Math.abs(target - lastScrub) > 0.15 || now - lastScrubAt > 250) {
-              video.currentTime = target;
-              lastScrub = target;
-              lastScrubAt = now;
-            }
-            timecodeDisplay.textContent = formatTimecode(target);
-          }
-        }
-      });
-    } else {
-      // Reduced motion (or no Lenis): hold a single still frame, no scrubbing
-      video.addEventListener('loadedmetadata', () => { video.currentTime = 0.01; });
-      liveVelocity.textContent = 'VEL // reduced motion';
-    }
-
-    // 4. Escape closes the lightbox
-    window.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeLightbox();
-    });
-
-    // 5. Back-to-top floating button
-    const backToTop = document.getElementById('backToTop');
-    window.addEventListener('scroll', () => {
-      backToTop.classList.toggle('show', window.scrollY > window.innerHeight * 1.2);
+  /* 4. A little tilt under the pointer on desktop only; phones skip it. */
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hover: hover)').matches) {
+    var MAX = 4;
+    grid.addEventListener('pointermove', function (e) {
+      var mat = e.target.closest ? e.target.closest('.mat') : null;
+      if (!mat) return;
+      var r = mat.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - 0.5;
+      var y = (e.clientY - r.top) / r.height - 0.5;
+      mat.style.transform = 'perspective(900px) rotateX(' + (-y * MAX).toFixed(2) + 'deg) rotateY(' + (x * MAX).toFixed(2) + 'deg)';
     }, { passive: true });
-    backToTop.addEventListener('click', () => {
-      if (lenis) lenis.scrollTo(0);
-      else window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    grid.addEventListener('pointerleave', function () {
+      [].forEach.call(grid.querySelectorAll('.mat'), function (m) { m.style.transform = ''; });
     });
+  }
 
-    // NOTE: this page deliberately does NOT register sw.js.
-    // The site's service worker caches navigations under a single 'index.html'
-    // key, so registering it here would overwrite the homepage's offline copy.
-  </script>
+  /* NOTE: this page deliberately does NOT register sw.js.
+     The site's service worker caches navigations under a single 'index.html' key,
+     so registering it here would overwrite the homepage's offline copy. */
+})();
+</script>
 </body>
 </html>
