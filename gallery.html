@@ -136,7 +136,7 @@
   .frame:hover .mat img{transform:scale(1.015)}
   .frame:focus-visible{outline:none}
   .frame:focus-visible .mat{outline:2px solid var(--a);outline-offset:3px}
-  .cap{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin-top:.5rem;
+  .cap{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin:0 0 .45rem;
     font:500 10px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
   .cap .label{font:400 1.05rem/1.2 var(--serif);font-style:italic;letter-spacing:0;text-transform:none;color:#dff2ef}
   .cap .code{color:color-mix(in srgb,var(--a) 78%,#ffffff)}
@@ -264,8 +264,8 @@
     el.setAttribute('role', 'button');
     el.setAttribute('aria-label', 'Open plate ' + num + ' full screen');
     el.innerHTML =
-      '<div class="mat"><img src="gallery-' + num + '.webp" alt="Archive plate ' + num + '" loading="lazy" decoding="async" /></div>' +
-      '<div class="cap"><span class="label">' + title + '</span><span class="code">[GAL-' + num + ' // WEBP]</span></div>';
+      '<div class="cap"><span class="label">' + title + '</span><span class="code">[GAL-' + num + ' // WEBP]</span></div>' +
+      '<div class="mat"><img src="gallery-' + num + '.webp" alt="Archive plate ' + num + '" loading="lazy" decoding="async" /></div>';
     el.addEventListener('click', function () { open(el); });
     el.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(el); }
